@@ -1,0 +1,64 @@
+# Java / Build
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+bin/
+build/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# Credentials & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*credentials*.json
+*secret*.json
+*token*.json
+
+# Assets
+assets/
+images/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.ico
+*.mp4
+*.mp3
+*.wav
+*.db
+*.sqlite
+*.zip
+
+# Documents (except README)
+*.md
+!README.md
+!readme.md
+docs/
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.txt
